@@ -1702,7 +1702,7 @@ void namcos2_base_state::configure_common_standard(machine_config &config)
 
 	NVRAM(config, "nvram", nvram_device::DEFAULT_ALL_1);
 
-	NAMCO_C139(config, m_sci);
+	NAMCO_C139(config, m_sci, 0U);
 	m_sci->irq_cb().set(FUNC(namcos2_base_state::sci_int_w));
 
 	SCREEN(config, m_screen);
