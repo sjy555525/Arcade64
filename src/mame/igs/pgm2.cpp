@@ -1501,13 +1501,13 @@ GAME( 2007, orleg2_104jp, orleg2, pgm2,        pgm2, pgm2_state, common_init,   
 GAME( 2007, orleg2_103jp, orleg2, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Alta license)", "Saiyuu Shakuyakuden 2 (V103, Japan)", MACHINE_SUPPORTS_SAVE )
 GAME( 2007, orleg2_101jp, orleg2, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Alta license)", "Saiyuu Shakuyakuden 2 (V101, Japan)", MACHINE_SUPPORTS_SAVE )
 
-GAME( 2007, orleg2_104hk, orleg2, pgm2,        pgm2, pgm2_state, init_orleg2,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V104, Hong Kong)", MACHINE_SUPPORTS_SAVE )
-GAME( 2007, orleg2_103hk, orleg2, pgm2,        pgm2, pgm2_state, init_orleg2,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V103, Hong Kong)", MACHINE_SUPPORTS_SAVE )
-GAME( 2007, orleg2_101hk, orleg2, pgm2,        pgm2, pgm2_state, init_orleg2,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V101, Hong Kong)", MACHINE_SUPPORTS_SAVE )
+GAME( 2007, orleg2_104hk, orleg2, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V104, Hong Kong)", MACHINE_SUPPORTS_SAVE )
+GAME( 2007, orleg2_103hk, orleg2, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V103, Hong Kong)", MACHINE_SUPPORTS_SAVE )
+GAME( 2007, orleg2_101hk, orleg2, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V101, Hong Kong)", MACHINE_SUPPORTS_SAVE )
 
-GAME( 2007, orleg2_104tw, orleg2, pgm2,        pgm2, pgm2_state, init_orleg2,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V104, Taiwan)", MACHINE_SUPPORTS_SAVE )
-GAME( 2007, orleg2_103tw, orleg2, pgm2,        pgm2, pgm2_state, init_orleg2,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V103, Taiwan)", MACHINE_SUPPORTS_SAVE )
-GAME( 2007, orleg2_101tw, orleg2, pgm2,        pgm2, pgm2_state, init_orleg2,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V101, Taiwan)", MACHINE_SUPPORTS_SAVE )
+GAME( 2007, orleg2_104tw, orleg2, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V104, Taiwan)", MACHINE_SUPPORTS_SAVE )
+GAME( 2007, orleg2_103tw, orleg2, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V103, Taiwan)", MACHINE_SUPPORTS_SAVE )
+GAME( 2007, orleg2_101tw, orleg2, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Huatong license)", "Xiyou Shi E Chuan 2 (V101, Taiwan)", MACHINE_SUPPORTS_SAVE )
 
 // Knights of Valour 2 New Legend
 //三國戰紀2橫掃千軍 New Legend/Sānguó Zhàn Jì 2 Héngsǎo Qiān Jūn  New Legend (Oversea; Mixed Traditional and Simplified Chinese)
@@ -1521,17 +1521,17 @@ GAME( 2008, kov2nl_302cn, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   
 GAME( 2008, kov2nl_301cn, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Huatong license)", "Sanguo Zhan Ji 2 Gaishi Yingxiong (V301, China)", MACHINE_SUPPORTS_SAVE )
 GAME( 2008, kov2nl_300cn, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Huatong license)", "Sanguo Zhan Ji 2 Gaishi Yingxiong (V300, China)", MACHINE_SUPPORTS_SAVE )
 
-GAME( 2008, kov2nl_302jp, kov2nl, pgm2,        pgm2, pgm2_state, init_kov2nl,   ROT0, "IGS (Alta license)", "Sangoku-Senki 2 Ranse Eiyu (V302, Japan)", MACHINE_SUPPORTS_SAVE )
-GAME( 2008, kov2nl_301jp, kov2nl, pgm2,        pgm2, pgm2_state, init_kov2nl,   ROT0, "IGS (Alta license)", "Sangoku-Senki 2 Ranse Eiyu (V301, Japan)", MACHINE_SUPPORTS_SAVE )
-GAME( 2008, kov2nl_300jp, kov2nl, pgm2,        pgm2, pgm2_state, init_kov2nl,   ROT0, "IGS (Alta license)", "Sangoku-Senki 2 Ranse Eiyu (V300, Japan)", MACHINE_SUPPORTS_SAVE )
+GAME( 2008, kov2nl_302jp, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Alta license)", "Sangoku-Senki 2 Ranse Eiyu (V302, Japan)", MACHINE_SUPPORTS_SAVE )
+GAME( 2008, kov2nl_301jp, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Alta license)", "Sangoku-Senki 2 Ranse Eiyu (V301, Japan)", MACHINE_SUPPORTS_SAVE )
+GAME( 2008, kov2nl_300jp, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS (Alta license)", "Sangoku-Senki 2 Ranse Eiyu (V300, Japan)", MACHINE_SUPPORTS_SAVE )
 
-GAME( 2008, kov2nl_302hk, kov2nl, pgm2,        pgm2, pgm2_state, init_kov2nl,   ROT0, "IGS", "Sanguo Zhan Ji 2 Gaishi Yingxiong (V302, Hong Kong)", MACHINE_SUPPORTS_SAVE )
-GAME( 2008, kov2nl_301hk, kov2nl, pgm2,        pgm2, pgm2_state, init_kov2nl,   ROT0, "IGS", "Sanguo Zhan Ji 2 Gaishi Yingxiong (V301, Hong Kong)", MACHINE_SUPPORTS_SAVE )
-GAME( 2008, kov2nl_300hk, kov2nl, pgm2,        pgm2, pgm2_state, init_kov2nl,   ROT0, "IGS", "Sanguo Zhan Ji 2 Gaishi Yingxiong (V300, Hong Kong)", MACHINE_SUPPORTS_SAVE )
+GAME( 2008, kov2nl_302hk, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS", "Sanguo Zhan Ji 2 Gaishi Yingxiong (V302, Hong Kong)", MACHINE_SUPPORTS_SAVE )
+GAME( 2008, kov2nl_301hk, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS", "Sanguo Zhan Ji 2 Gaishi Yingxiong (V301, Hong Kong)", MACHINE_SUPPORTS_SAVE )
+GAME( 2008, kov2nl_300hk, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS", "Sanguo Zhan Ji 2 Gaishi Yingxiong (V300, Hong Kong)", MACHINE_SUPPORTS_SAVE )
 
-GAME( 2008, kov2nl_302tw, kov2nl, pgm2,        pgm2, pgm2_state, init_kov2nl,   ROT0, "IGS", "Sanguo Zhan Ji 2 Guang Sao Yu Jun (V302, Taiwan)", MACHINE_SUPPORTS_SAVE )
-GAME( 2008, kov2nl_301tw, kov2nl, pgm2,        pgm2, pgm2_state, init_kov2nl,   ROT0, "IGS", "Sanguo Zhan Ji 2 Guang Sao Yu Jun (V301, Taiwan)", MACHINE_SUPPORTS_SAVE )
-GAME( 2008, kov2nl_300tw, kov2nl, pgm2,        pgm2, pgm2_state, init_kov2nl,   ROT0, "IGS", "Sanguo Zhan Ji 2 Guang Sao Yu Jun (V300, Taiwan)", MACHINE_SUPPORTS_SAVE )
+GAME( 2008, kov2nl_302tw, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS", "Sanguo Zhan Ji 2 Guang Sao Yu Jun (V302, Taiwan)", MACHINE_SUPPORTS_SAVE )
+GAME( 2008, kov2nl_301tw, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS", "Sanguo Zhan Ji 2 Guang Sao Yu Jun (V301, Taiwan)", MACHINE_SUPPORTS_SAVE )
+GAME( 2008, kov2nl_300tw, kov2nl, pgm2,        pgm2, pgm2_state, common_init,   ROT0, "IGS", "Sanguo Zhan Ji 2 Guang Sao Yu Jun (V300, Taiwan)", MACHINE_SUPPORTS_SAVE )
 
 // Dodonpachi Daioujou Tamashii - should be a V200 too
 GAME( 2010, ddpdojt,      0,      pgm2_ramrom, pgm2, ddpdojt_state, common_init,  ROT270, "IGS / Cave (Tong Li Animation license)", "DoDonPachi Dai-Ou-Jou Tamashii (V201, China)", MACHINE_SUPPORTS_SAVE )
