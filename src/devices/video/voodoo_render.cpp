@@ -2244,8 +2244,7 @@ void voodoo_renderer::rasterizer(s32 y, const voodoo_renderer::extent_t &extent,
 	// apply clipping
 	if (fbzmode.enable_clipping())
 	{
-		// Y clipping buys us the whole scanline
-		if (scry < poly.cliptop || scry >= poly.clipbottom)
+		if (y < poly.cliptop || y >= poly.clipbottom)
 		{
 			threadstats.clip_fail += stopx - startx;
 			return;
