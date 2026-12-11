@@ -4329,7 +4329,7 @@ taito/taitosj.cpp
 
 //taito/taitotx.cpp          // chd, mnw
 
-//taito/taitotz.cpp          // hangs while booting, some chd
+taito/taitotz.cpp          // hangs while booting, some chd
 
 taito/taitowlf.cpp
 -p5txla                      // disk boot failure
