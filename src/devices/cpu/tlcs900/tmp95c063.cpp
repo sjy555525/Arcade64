@@ -1301,7 +1301,8 @@ void tmp95c063_device::execute_set_input(int input, int level)
 		/* Is INT0 functionality enabled? */
 		if (BIT(m_iimc, 2))
 		{
-			if (BIT(m_iimc, 1))
+			// IIMC bit 1 (I0LE) set selects level detection
+			if (!BIT(m_iimc, 1))
 			{
 				/* Rising edge detect */
 				if (m_level[TLCS900_INT0] == CLEAR_LINE && level == ASSERT_LINE)
@@ -1391,6 +1392,15 @@ void tmp95c063_device::execute_set_input(int input, int level)
 			m_int_reg[INTE56] &= ~0x80;
 		}
 		m_level[TLCS900_INT6] = level;
+		break;
+
+	case TLCS900_INT8:
+		// rising edge sets the request flag
+		if (m_level[TLCS900_INT8] == CLEAR_LINE && level == ASSERT_LINE)
+		{
+			m_int_reg[INTE78] |= 0x80;
+		}
+		m_level[TLCS900_INT8] = level;
 		break;
 
 	case TLCS900_TIO:   /* External timer input for timer 0 */
